@@ -1,0 +1,7 @@
+order_id,customer_name,product,quantity,price,order_date,country
+1,Ana,Notebook,2,1200,2026-03-01,Argentina
+2,Juan,Mouse,1,25,2026-03-02,Argentina
+3,,Keyboard,1,45,2026-03-02,Chile
+4,Lucia,Monitor,,300,2026-03-03,Argentina
+5,Pedro,Laptop,1,1500,2026-03-04,
+5,Pedro,Laptop,1,1500,2026-03-04,
